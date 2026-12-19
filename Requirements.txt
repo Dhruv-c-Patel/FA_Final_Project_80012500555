@@ -7,4 +7,3 @@ scipy
 plotly
 scikit-learn
 yfinance
-statsmodels
